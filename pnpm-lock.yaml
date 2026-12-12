@@ -204,7 +204,7 @@ importers:
         specifier: ^10.16.0
         version: 10.16.0(jiti@2.7.0)
       knip:
-        specifier: ^6.51.1
+        specifier: ^6.53.0
         version: 6.53.0
       prettier:
         specifier: ^3.10.2
